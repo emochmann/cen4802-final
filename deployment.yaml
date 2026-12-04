@@ -1,0 +1,21 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mod6todo-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mod6todo
+  template:
+    metadata:
+      labels:
+        app: mod6todo
+    spec:
+      containers:
+        - name: mod6todo
+          image: mod6todo:1.0
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8080
