@@ -37,6 +37,11 @@ jobs:
           name: Mod6Todo-WAR
           path: target/Mod6Todo.war
 
+      - name: Set up QEMU
+        uses: docker/setup-qemu-action@v3
+        with:
+          platforms: arm64
+
       - name: Build Docker image
         run: docker build --platform linux/arm64 -t mod6todo-final:${{ github.sha }} .
 
