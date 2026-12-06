@@ -12,6 +12,7 @@
 <body>
 
 <h1>My Docker To-Do List</h1>
+<p><strong>Application Version 2.0</strong></p>
 
 <p>
     <a href="<%= request.getContextPath() %>/todo?action=addPage">

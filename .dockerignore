@@ -8,3 +8,4 @@ terraform/
 *.jfr
 *.tar
 .DS_Store
+terraform-kubernetes/
